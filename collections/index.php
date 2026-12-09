@@ -14,7 +14,7 @@ header("Content-Type: text/html; charset=".$CHARSET);
 
 $collManager = new OccurrenceManager();
 $collManager->reset();
-$currentPage = $_SERVER['REQUEST_URI'];
+$currentPage = $CLIENT_ROOT . '/collections/index.php';
 
 $otherCatArr = $collManager->getOccurVoucherProjects();
 
