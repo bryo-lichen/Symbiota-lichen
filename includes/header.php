@@ -751,7 +751,7 @@ $collectionSearchPage = $SHOULD_USE_HARVESTPARAMS ? '/collections/index.php' : '
 								<a href="http://bryophyteportal.org" target="_blank"><?= $LANG['BRYO_PORTAL']; ?></a>
 							</li>
 							<li>
-								<a href="https://globaltcn.utk.edu/"><?= $LANG['GLOBAL_NETWORK']; ?></a>
+								<a href="https://help.lichenportal.org/index.php/en/global-tcn-archive/"><?= $LANG['GLOBAL_NETWORK']; ?></a>
 							</li>
 							<li>
 								<a href="http://mycoportal.org" target="_blank">MyCoPortal</a>
