@@ -66,7 +66,7 @@ $searchVar = $collManager->getQueryTermStr();
 </head>
 <body>
 <div id="service-container" data-search-var="<?= $searchVar; ?>"></div>
-<div id="all_collections_parent_container" data-config='<?= json_encode(['CURRENT_URL' => Sanitize::outString($_SERVER['REQUEST_URI'])]) ?>'></div>
+<div id="all_collections_parent_container" data-config='<?= json_encode(['CURRENT_URL' => $CLIENT_ROOT . '/collections/harvestparams.php']) ?>'></div>
 <?php
 	include($SERVER_ROOT.'/includes/header.php');
 	?>
