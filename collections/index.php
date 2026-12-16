@@ -12,7 +12,6 @@ Language::load([
 
 header("Content-Type: text/html; charset=".$CHARSET);
 
-
 $collManager = new OccurrenceManager();
 $collManager->reset();
 $currentPage = $CLIENT_ROOT . '/collections/index.php';
